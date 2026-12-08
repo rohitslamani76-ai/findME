@@ -1,0 +1,16 @@
+{
+  "app": {
+    "title": "findME",
+    "tagline": "SSIT ಕಾಲೇಜಿನ ಲೈವ್ “ಎಲ್ಲಿದ್ದಾರೆ…?” ಬೋರ್ಡ್."
+  },
+  "language": {
+    "label": "ಭಾಷೆ",
+    "en": "English",
+    "kn": "ಕನ್ನಡ",
+    "hi": "हिन्दी"
+  },
+  "theme": {
+    "toDark": "ಡಾರ್ಕ್ ಮೋಡ್",
+    "toLight": "ಲೈಟ್ ಮೋಡ್"
+  }
+}

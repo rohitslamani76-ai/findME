@@ -1,0 +1,16 @@
+{
+  "app": {
+    "title": "findME",
+    "tagline": "A live “Where is…?” board for SSIT college."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "kn": "ಕನ್ನಡ",
+    "hi": "हिन्दी"
+  },
+  "theme": {
+    "toDark": "Dark mode",
+    "toLight": "Light mode"
+  }
+}

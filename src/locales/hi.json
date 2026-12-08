@@ -1,0 +1,16 @@
+{
+  "app": {
+    "title": "findME",
+    "tagline": "SSIT कॉलेज के लिए लाइव “कहाँ हैं…?” बोर्ड।"
+  },
+  "language": {
+    "label": "भाषा",
+    "en": "English",
+    "kn": "ಕನ್ನಡ",
+    "hi": "हिन्दी"
+  },
+  "theme": {
+    "toDark": "डार्क मोड",
+    "toLight": "लाइट मोड"
+  }
+}
